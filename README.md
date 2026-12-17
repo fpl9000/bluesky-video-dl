@@ -75,7 +75,7 @@ GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -X main.version=v1.
 
 In a Windows Command Prompt, set the variables first with `set GOOS=windows` and `set GOARCH=amd64`. Use `GOARCH=arm64` for Windows on ARM. `-s -w` strips debugging symbols to make the file smaller, `-trimpath` removes local file paths from the binary, and `-X main.version=...` sets the version that `-version` prints.
 
-Prebuilt Windows executables are attached to the [releases](https://github.com/fpl9000/bluesky-video-dl/releases).
+Prebuilt Windows executables, when there are any, are attached to the repository's [releases](https://github.com/fpl9000/bluesky-video-dl/releases). Do not commit executables to the repository itself; `.gitignore` already excludes `*.exe`.
 
 ## Testing
 
